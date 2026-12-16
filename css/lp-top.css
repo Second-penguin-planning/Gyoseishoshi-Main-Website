@@ -868,3 +868,26 @@
 
     .lp-detail-cta .lp-btn { width: 100%; }
 }
+
+/* ---------- 特定技能 申請資料一覧バナー ---------- */
+.lp-tokutei-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 880px;
+    margin: 32px auto 0;
+    padding: 20px 24px;
+    border: 1px solid rgba(226, 201, 143, 0.6);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    text-align: left;
+}
+.lp-tokutei-title { margin: 0 0 6px; color: var(--lp-gold-light); font-weight: 700; font-size: 1.05rem; }
+.lp-tokutei-title i { margin-right: 8px; }
+.lp-tokutei-lead { margin: 0; color: rgba(255, 255, 255, 0.85); font-size: 0.9rem; line-height: 1.7; }
+.lp-tokutei-banner .lp-btn { flex-shrink: 0; }
+@media (max-width: 700px) {
+    .lp-tokutei-banner { flex-direction: column; align-items: stretch; text-align: center; padding: 18px; }
+    .lp-tokutei-banner .lp-btn { width: 100%; }
+}
